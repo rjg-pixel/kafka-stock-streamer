@@ -1,0 +1,6 @@
+yfinance==0.2.36
+kafka-python==2.0.2
+pyspark==3.4.1
+cassandra-driver==3.29.0
+python-dotenv==1.0.0
+pytest==7.4.3
